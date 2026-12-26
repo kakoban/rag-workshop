@@ -1,0 +1,17 @@
+psutil
+requests
+python-dotenv
+pypdf
+pymupdf
+chromadb
+jupyter
+ipykernel
+ipywidgets
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-ollama
+langchain-google-genai
+torch
+sentence-transformers
